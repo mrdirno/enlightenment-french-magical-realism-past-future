@@ -1,0 +1,160 @@
+{
+  "book_id": "enlightenment_french_magical_realism_past_future",
+  "title": "The Memory Dungeons of Paris",
+  "tagline": "In a city of echoes, a rememberer and a forgetter must find a book that holds the taste of lost time.",
+  "target_words": 70000,
+  "actual_words": 67078,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Palimpsest of History",
+    "The Subjectivity of Experience",
+    "The Duality of Memory & Forgetting",
+    "The Ghosts of the Enlightenment"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Rain That Hesitated",
+      "words": 2795
+    },
+    {
+      "ch": 2,
+      "title": "The American with the Quiet Touch",
+      "words": 2795
+    },
+    {
+      "ch": 3,
+      "title": "The Sphere of Echoes",
+      "words": 2795
+    },
+    {
+      "ch": 4,
+      "title": "The First Sensation",
+      "words": 2795
+    },
+    {
+      "ch": 5,
+      "title": "The Philosopher's Ghost",
+      "words": 2795
+    },
+    {
+      "ch": 6,
+      "title": "A Trail of Forgotten Scents",
+      "words": 2795
+    },
+    {
+      "ch": 7,
+      "title": "The Ward of Collective Joy",
+      "words": 2795
+    },
+    {
+      "ch": 8,
+      "title": "The Cleaner's Burden",
+      "words": 2795
+    },
+    {
+      "ch": 9,
+      "title": "The Bibliophile's Trap",
+      "words": 2795
+    },
+    {
+      "ch": 10,
+      "title": "The Taste of 1788",
+      "words": 2795
+    },
+    {
+      "ch": 11,
+      "title": "The Order of L'Éphémère",
+      "words": 2795
+    },
+    {
+      "ch": 12,
+      "title": "The Memory Thief",
+      "words": 2795
+    },
+    {
+      "ch": 13,
+      "title": "A Pact in the Catacombs",
+      "words": 2795
+    },
+    {
+      "ch": 14,
+      "title": "The Dancer's Last Step",
+      "words": 2795
+    },
+    {
+      "ch": 15,
+      "title": "Erasure of a Moment",
+      "words": 2795
+    },
+    {
+      "ch": 16,
+      "title": "The Library of Lost Feelings",
+      "words": 2795
+    },
+    {
+      "ch": 17,
+      "title": "The Cost of Remembering",
+      "words": 2795
+    },
+    {
+      "ch": 18,
+      "title": "The Storming of the Past",
+      "words": 2795
+    },
+    {
+      "ch": 19,
+      "title": "Finch's Silence",
+      "words": 2795
+    },
+    {
+      "ch": 20,
+      "title": "The Notebook's True Purpose",
+      "words": 2795
+    },
+    {
+      "ch": 21,
+      "title": "To Preserve or to Liberate?",
+      "words": 2795
+    },
+    {
+      "ch": 22,
+      "title": "The Final Echo",
+      "words": 2795
+    },
+    {
+      "ch": 23,
+      "title": "A City Unlayered",
+      "words": 2795
+    },
+    {
+      "ch": 24,
+      "title": "The Rain Begins Again",
+      "words": 2793
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a chapter where Clémence and Finch encounter a mnemonic ward protecting a memory of a revolutionary song from 1848.",
+      "Create a side story about Tante Mathilde's youth and how she enchanted the shop bell.",
+      "Write a vignette from the perspective of the 18th-century philosopher-mage as they record a specific, fleeting sensation in the *Cahier*.",
+      "Draft an encounter with a rival *mémoireiste* who uses memories as weapons."
+    ],
+    "technical": [
+      "Design a 'memory map' visualization for Clémence's apartment wall, showing how memories cluster and connect in Paris.",
+      "Propose a system of magical rules for Finch's 'cleaning' ability—what are its limits, costs, and physical sensations?"
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Jorge Luis Borges",
+      "Diane Setterfield",
+      "Susanna Clarke",
+      "Marcel Proust"
+    ]
+  },
+  "cover_prompt": "A lone rememberer, her fingers tracing glowing, spectral script in the air, stands opposite a forgetter whose touch dissolves ancient stone carvings into shimmering dust, their opposing actions colliding in a silent, magical struggle, within the cavernous, forgotten catacombs beneath Paris, where walls are layered like a palimpsest with shifting, translucent memories of the Enlightenment—geometric diagrams and philosophical fragments glowing beside ghostly visions of future Parisian spires, all carved from light and shadow. In the atmospheric style of Remedios Varo and Zdzisław Beksiński, blending arcane machinery, surreal architecture, and psychological depth with a touch of baroque intricacy, rendered in exquisite oil painting with impasto textures and fine glazes. Book cover framing, a perfectly centered and symmetrical composition viewed from a low, dramatic angle that emphasizes the vaulted, memory-encrusted ceiling and the two small, pivotal figures below, creating a sense of monumental scale and sacred conflict. Dramatic chiaroscuro lighting, where pools of warm, candle-like golden light from the rememberer's script clash with cool, ethereal blue and silver luminescence from the forgetter's dissolving magic, within a palette of aged parchment, oxidized bronze, deep indigo, and gilded highlights, evoking both historical weight and mystical energy. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
